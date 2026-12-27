@@ -198,7 +198,7 @@ try {
      },
      voice: {
        provider: '11labs',
-       voiceId: 'pNInz6obpgDQGcFmaJgB',
+       voiceId: 'talia',
      },
      firstMessage: 'Hello! How can I help you today?',
    });
